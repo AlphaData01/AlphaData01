@@ -12,7 +12,7 @@
 
 I am currently pursuing a Master's degree in Robotics and Artificial Intelligence. My research interests focus on machine learning, computational intelligence, and the development of learning algorithms for autonomous robotic systems.
 
-<img align="right" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif" width="320" alt="Programming illustration">
+<img align="right" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif" width="420" alt="Programming illustration">
 
 ## Research Interests
 
@@ -21,7 +21,7 @@ I am currently pursuing a Master's degree in Robotics and Artificial Intelligenc
 - Reinforcement Learning
 - Mathematical and Computational Optimization
 
-## Technical Skills & Tools
+<h3>Technical Skills & Tools</h3>
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,pytorch,opencv,linux,git&perline=9" />
